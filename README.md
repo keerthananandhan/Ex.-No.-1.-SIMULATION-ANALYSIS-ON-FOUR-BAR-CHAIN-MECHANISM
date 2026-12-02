@@ -29,7 +29,9 @@
 <img width="1920" height="1080" alt="Screenshot (26)" src="https://github.com/user-attachments/assets/df3ff910-0736-4806-a67e-3efe33979fec" />
 
 
-<img width="1920" height="1080" alt="Screenshot (26)" src="https://github.com/user-attachments/assets/ee0247d8-e8a7-4a3a-a532-a86512d18ba6" />
+<img width="1920" height="1080" alt="Screenshot (25)" src="https://github.com/user-attachments/assets/82740e19-2123-485d-a88d-42f263ce5005" />
+
+
 
 ## Output:
 
